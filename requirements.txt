@@ -49,6 +49,7 @@ msgpack==1.1.2
 murmurhash==1.0.15
 networkx==3.4.2
 nnAudio==0.3.3
+num2words>=0.5.14
 numba==0.64.0
 numpy==1.23.5
 omegaconf==2.3.0
